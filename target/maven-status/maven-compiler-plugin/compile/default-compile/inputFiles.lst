@@ -1,0 +1,15 @@
+/Users/macbook/Music/springbope/src/main/java/com/university/studentmgmt/StudentmgmtApplication.java
+/Users/macbook/Music/springbope/src/main/java/com/university/studentmgmt/controller/api/CoursRestController.java
+/Users/macbook/Music/springbope/src/main/java/com/university/studentmgmt/controller/api/InscriptionRestController.java
+/Users/macbook/Music/springbope/src/main/java/com/university/studentmgmt/controller/web/CoursWebController.java
+/Users/macbook/Music/springbope/src/main/java/com/university/studentmgmt/controller/web/EtudiantWebController.java
+/Users/macbook/Music/springbope/src/main/java/com/university/studentmgmt/controller/web/InscriptionWebController.java
+/Users/macbook/Music/springbope/src/main/java/com/university/studentmgmt/model/Cours.java
+/Users/macbook/Music/springbope/src/main/java/com/university/studentmgmt/model/Etudiant.java
+/Users/macbook/Music/springbope/src/main/java/com/university/studentmgmt/model/Inscription.java
+/Users/macbook/Music/springbope/src/main/java/com/university/studentmgmt/repository/CoursRepository.java
+/Users/macbook/Music/springbope/src/main/java/com/university/studentmgmt/repository/EtudiantRepository.java
+/Users/macbook/Music/springbope/src/main/java/com/university/studentmgmt/repository/InscriptionRepository.java
+/Users/macbook/Music/springbope/src/main/java/com/university/studentmgmt/service/CoursService.java
+/Users/macbook/Music/springbope/src/main/java/com/university/studentmgmt/service/EtudiantService.java
+/Users/macbook/Music/springbope/src/main/java/com/university/studentmgmt/service/InscriptionService.java
